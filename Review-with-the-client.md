@@ -18,3 +18,7 @@ Ook deze keer hebben we weer vooral algemene feedback gekregen. Deze keer was Mi
 * 1 onderdeel helemaal goed uitwerken in plaats van meerdere onderdelen maar minder goede uitwerking.
 > Geen prototype met alle functies! Je moet 1 onderdeel perfect uitwerken.
 * Geen inlog of registreer uitwerken.
+
+## Next Step
+
+Ik ben heel erg blij met de reactie en feedback die we afgelopen meeting ontvangen hebben en ik kan hier ook zeker mee aan de slag. Meteen na de meeting ben ik dan ook alvast begonnen met het nieuwe (aangepaste) design zodat ik die zo snel mogelijk kan opsturen voor nieuwe feedback en kan beginnen met het schrijven van de code.
